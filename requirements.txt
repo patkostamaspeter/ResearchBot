@@ -1,0 +1,12 @@
+botbuilder-core
+botbuilder-dialogs
+botbuilder-integration-aiohttp
+aiohttp
+python-dotenv
+
+# Azure AI Foundry & Identity
+azure-ai-projects
+azure-ai-inference
+azure-identity
+openai
+
